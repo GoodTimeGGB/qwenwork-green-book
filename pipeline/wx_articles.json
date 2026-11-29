@@ -1,5 +1,21 @@
 [
  {
+  "title": "最近又长本事了！每周新本事Vol.01",
+  "desc": "练了几招，给你展示",
+  "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/RTs2B6JK9wzZYckcs7uboH2vhN1kqn0o9OzO9juSpgc5l8lYSibsuE8ePUfS60Q4K9ic3icHUiaibqfKqKlXXhuokzn375vFeR6ASiaMCy4fWmd9g/0?wx_fmt=jpeg",
+  "author": "勤学苦练的",
+  "published": "2026-11-27",
+  "published_ts": 1795773725,
+  "url": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486079&idx=1",
+  "cover_local": "wx_assets/f40276a5c442.webp",
+  "content": "<p>QwenWork Product来看看最近两周， 千仔 又练了哪些新本事吧！</p>\n<h4 class=\"wx-sub\">01</h4>\n<p>新增11款国产模型， 你的“模型全家桶”来了以前， 想换个模型，各家得分开折腾。</p>\n<p>现在 ，Qwen4-Max 在千问办公首发接入，11 款国产模型同步上线：Qwen4-Max、Qwen3.8-Max、Qwen3.8-Flash、MiniMax-M3.1-Flash、Ling-3.1-Flash、DeepSeek-V4.1-Flash、DeepSeek-V4-Pro、GLM-5.3、GLM-5.3-Flash、Kimi-K3.1-Pro、Step-5-Preview。</p>\n<p>从日常办公、创意设计到复杂任务，按需切换得力搭档，千问办公全包了。</p>\n<h4 class=\"wx-sub\">02</h4>\n<p>资料空间里的 HTML， 一键发布成网页以前， 一个网页文件想上线，得先下载到本地，再上传部署。</p>\n<p>现在 ，资料空间里的 HTML 文件可以直接发布成在线网页，还能设置访问权限。辛苦做出来的页面，不用卡在最后一步。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/d6cf3e8f18ea.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">03</h4>\n<h4 class=\"wx-sub\">Web 端支持任务分享， 对话过程一键转交</h4>\n<p>以前， 想把做任务的过程给别人看，只能截图、复制粘贴，过程还总讲不清。</p>\n<p>现在 ，Web 端支持任务分享，一键分享对话，对方点开就能看见全过程，自动对齐颗粒度。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/5cf6abefdbbd.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">04</h4>\n<p>钉钉、飞书的资料， 直接进协作空间以前， 想把钉钉、飞书里的资料搬进协作空间，得自己下载上传。</p>\n<p>现在 ，协作空间可以直接引入钉钉群聊信息、钉钉多维表格、AI 听记、钉钉文档、飞书文档。资料在哪直接用，不用再做搬运工。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/059a526c06bf.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">05</h4>\n<p>新一轮提问置顶， 正在干活的会话永远在视野内</p>\n<p>以前， 会话一多，正在进行的任务就被淹没在列表里，切来切去找半天。</p>\n<p>现在 ，新一轮提问置顶展示，正在工作的会话永远在视野之内，再也不用满世界找任务。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/e171c70e1126.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">06</h4>\n<h4 class=\"wx-sub\">上线消息中心，关键动态及时掌握</h4>\n<p>以前， 产品更新了什么？有什么资讯？重要提醒有没有漏掉？消息散落在各处。</p>\n<p>现在 ，消息中心上线，产品动态、资讯通知、消息通知，想看哪类点哪类，找消息不再靠缘分。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/66314c1c6fb3.webp\" loading=\"lazy\" alt=\"\"></figure>\n<p>最后，这些基础体验，我们也顺手优化了：模型分区更清晰，不常用的模型可以隐藏技能面板支持按名称和描述搜索，方便查找设置里可开启未读角标，未读任务数一眼可见IM 会话按主会话、子会话分层，支持改名和归档本机、云端、其他电脑上的任务和项目统一目录，可搜索、批量整理小窗口预览文件自动加宽，拖到边界就能展开成主内容收起任务侧栏后，鼠标悬停能临时查看任务列表</p>\n<p>支持从钉钉 AIhub 导入 MCP 连接器并免登授权，也能管理 Composio 连接器远控产物清单复用上次结果，打开更快你还期待哪些功能优化？ 评论区说说 ，我们安排。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/fb7a1db278fa.webp\" loading=\"lazy\" alt=\"\"></figure>",
+  "slug": "wx/b2624339cd",
+  "n_img": 6,
+  "n_block": 31,
+  "canonical_hint": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486079&idx=1",
+  "source_note": "2026-11-29 轮：本机 weixin 垂直搜索 urllib 返回 len=0（连续第 6 天不可用），改用内置 WebSearch 精确标题查询（§43.2）拿到官方 chksm 经典链接，本机 curl 桌面 Chrome UA + Referer 抓回 3,849,495B，var biz 命中目标号。raw HTML 自带 #js_content（appmsg_type=9），未走合成页。同题另有 ToB Dev（MzI0NTU0NjE3Mg==）转载版 mid=2247494189，未采用。"
+ },
+ {
   "title": "模型限免一整周，「千问办公疯狂星期四」来袭",
   "desc": "MiniMax M3.1 Flash模型限免一整周",
   "cover": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/RTs2B6JK9wxV0FLicAdTvO5PM9YrucbXXbvA50EZUDmdMcKWX0CMPALpibzh1GicUuLOuZwLcH4r0RLgUd1iaAiaPibBN62aueNNPnPyGMHI2ItNs/0?wx_fmt=jpeg",
