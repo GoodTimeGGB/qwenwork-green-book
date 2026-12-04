@@ -1,5 +1,21 @@
 [
  {
+  "title": "又攒了一堆NEW事！每周新本事Vol.02",
+  "desc": "来看看严苛的训练给我带来了什么新东西",
+  "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/RTs2B6JK9wwXELDvoJ4Gxic12wGgssJUOc7CtsiaPs51Bw6PRthY8555NHImzrdkh4zicHyFAnLQtesWlRRPK60HqBTMNGGZiaiaVbzRULm3XVEk/0?wx_fmt=jpeg",
+  "author": "很NEW的",
+  "published": "2026-12-03",
+  "published_ts": 1796299774,
+  "url": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486270&idx=1",
+  "cover_local": "wx_assets/1e96b54b37fa.webp",
+  "content": "<p class=\"wx-eyebrow\">QwenWork Product</p>\n<p>从上周到今天，勤学苦练的千仔六天里迭代了九次，协作空间里的小Q能接业务系统了、模型能选思考档位了，更多生态能力上架了， 请大家火速升级至 2.4.3 版本 ，探索体验！</p>\n<p>展开讲讲这周千仔都练了啥。</p>\n<h4 class=\"wx-sub\">01</h4>\n<p>小Q接上连接器了， 查数据、办业务交给它客户端 V2.4.0</p>\n<p>以前，协作空间里的小Q只能安装技能和专家套件，数据只能从对话消息、群空间关联的资料中获得，想让它查一下业务系统里的数据，只能手动去找。</p>\n<p>现在，小Q的设置里新增了连接器，可以接到团队常用的业务系统上。要小Q去查外部系统、跑某个服务时它能直接办，不用你手动来回搬。</p>\n<p>权限有两种授权方式：如果需要连接的系统是团队共用的，可以选择“公共授权”，由小Q管理员配置一个公用账号，群里任何人都用这个账号的权限；如果每个人的可见范围不同，可以选择“个人授权”，每个人用自己的账号登录，小Q只按这个人的权限查数据、办业务。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/8c5153ac183f.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">02</h4>\n<p>积分明细有本账，一页看清客户端 V2.4.0</p>\n<p>以前只知道积分少了，不知道花在哪个任务上，也不清楚哪些快过期。</p>\n<p>现在，个人账号新增了积分明细页，可以按来源和有效期查看可用、待生效和已过期的积分，哪些快到期、哪些还没生效，都能在这里查到。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/8fa17e60e369.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">03</h4>\n<p>统一文件打开方式， 入口浅了点击少了客户端 V2.4.0</p>\n<p>以前，对话里的本地文件和文档链接打开方式不统一，预览时要分别找入口。</p>\n<p>现在，文件卡片统一了打开方式：本地文件点“在默认应用中打开”，文档链接点“在默认浏览器中打开”，就能用电脑上的默认应用或浏览器查看内容。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/00b222569b6c.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">04</h4>\n<p>手机 APP 下载，首页扫码就行客户端 V2.4.0</p>\n<p>想用手机接着改电脑上的任务？不用问千仔手机端的 APP 是哪个了……任务首页新增手机 APP 下载二维码，换到手机上也能接着处理任务。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/05aa67990b7f.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">05</h4>\n<p>模型的思考强度，你来定</p>\n<h4 class=\"wx-sub\">客户端 V2.3.0</h4>\n<p>以前，想让模型多想一层或者回答快一些，没有单独的思考档位可以调，需要换个模型再试。</p>\n<p>现在，支持这项设置的模型可以选择“低”“自动”“高”三档思考强度，不用换模型就能调整。任务会记住上次选择的档位，继续对话时也可以修改，模型的消耗提示也更清楚。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/f063da1309f7.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">06</h4>\n<h4 class=\"wx-sub\">生态持续上新， 从日常工具到专业场景</h4>\n<p>过去一个多月， 千问办公 共上架生态能力 1359 项，其中技能 1066 个、连接器 219 个、专家套件 74 个。腾讯 ima、腾讯会议、万兴脑图等生态接入，拓展知识管理、会议协作与可视化创作能力；高德、飞常准让商旅出行更便捷，银河证券、畅捷通将专业能力延伸到金融投研与企业经营。同时，顺丰同城急送、WPS/金山文档、墨刀 AI、百望数电发票和威科先行也已接入。从日常办公到行业业务，让更多专业工具和服务在 千问办公 里“开口就能用”。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/d1d7305a331e.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">07</h4>\n<p>给任务打分，直接反馈问题客户端 V2.3.0</p>\n<p>产品体验不好，反馈问题的入口不明显，很可能嘴上“吐槽”几句就过去了。</p>\n<p>现在，大家是千仔尊贵的评委，可以给任务体验打分。对结果不满意，或者任务中途停了，都能选择原因、补充具体说明，帮助我们了解问题出在哪。点击右上角提交反馈时，系统会自动截一张界面图，附上当前的数据存储模式，便于排查，节省了大家沟通描述的时间。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/9c03eb531c5c.webp\" loading=\"lazy\" alt=\"\"></figure>\n<p>除了新功能，这次更新也优化了一些日常使用中比如任务排序、文件发送，以及音视频分析、连接器调用等场景的体验。登录、查看会话和使用本机文件时，也会更顺手。网页端和企业管理后台则完善了访问稳定性、网页发布和成员权限管理等细节。</p>\n<p>你还期待哪些功能优化？评论区说说，我们安排。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/889621ec3ae0.webp\" loading=\"lazy\" alt=\"\"></figure>",
+  "slug": "wx/1a6c3b23a8",
+  "n_img": 8,
+  "n_block": 41,
+  "canonical_hint": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486270&idx=1",
+  "source_note": "2026-12-04 轮：内置 WebSearch 精确栏目词（千问办公 每周新本事 Vol.02）第 1 条直接返回官方 chksm 经典分享链接（§43.2）→ 本机 curl 桌面 Chrome UA + Referer 抓回 3,878,310B，biz 命中目标号（本页 biz 为对象字面量 `biz: \"\" || \"MzcwMzM3NjM1NQ==\"` 形态）。appmsg_type=9、自带完整 #js_content，未走贴图合成页。"
+ },
+ {
   "title": "“数字重庆×千问办公”联合试点启动，AI同事上岗渝快政",
   "desc": "依托千问办公探索安全可控的政务智能办公新模式",
   "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/RTs2B6JK9wza7a35D2Cg5zJKdsuibdnuCDeflZB2e5mIhibIjRKzRVvhbNkwuONk3JAUuSSjchIVCVcic959uibDMxhercaibWDVD3bAibdRRSeV4/0?wx_fmt=jpeg",
