@@ -1,5 +1,21 @@
 [
  {
+  "title": "浙江省司法厅联合千问办公发布“法问”智能体",
+  "desc": "懂法律、会思考、能办事",
+  "cover": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/RTs2B6JK9wzTRpIlbmP7ccc50VkiaFiakXecN4EJs6O3icRDXfWqOkLPfMP51pgDBJbQHtbd7YEs5zlibl8r0ibdlSuHGHBjuAbAC4SSq2fhYeus/0?wx_fmt=jpeg",
+  "author": "千问办公",
+  "published": "2026-12-04",
+  "published_ts": 1796381244,
+  "url": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486309&idx=1",
+  "cover_local": "wx_assets/a3d6c0655ab9.webp",
+  "content": "<p class=\"wx-eyebrow\">QwenWork News</p>\n<p>12月4日，在第十三个国家宪法日到来之际，浙江省第六个“宪法与浙江”主题宣传月活动启动仪式在杭州举行。仪式现场，由浙江省委省政府部署、浙江省司法厅转化落地的“法问”法律服务智能体正式上线运行。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/a62acd8a6655.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">图注：“法问”法律服务智能体正式上线运行</h4>\n<p>“法问”智能体以“懂法律、会思考、能办事”为核心定位，依托省级法治知识中心与 千问办公 和千问大模型技术底座打造，面向公众、企业、法律服务人员及政府部门提供全场景AI法律服务。</p>\n<p>今年8月份，浙江省司法厅联合阿里云团队基于 千问办公 底座启动开发“法问”智能体，目前上线的版本已支持多种法律服务。“法问”采用“一底座支撑、四端口赋能、全场景覆盖”的建设架构，用户选择身份后进入对应工作台，只展示与该角色相关的功能模块。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/c6935ea99cac.webp\" loading=\"lazy\" alt=\"\"></figure>\n<h4 class=\"wx-sub\">图注：“法问”发布现场，小品演绎应用场景</h4>\n<p>公众端可把“法问”当作智能法律参谋，用日常语言描述问题，智能体即时进行法律解答、赔偿测算、司法鉴定预约，并根据需求精准匹配法律服务机构，让法律咨询像聊天一样简单。</p>\n<p>对于企业用户，“法问”智能体相当于智能法务专家，提供合同审查、合规自查、文书起草等服务。同时助力企业全球化布局，提供跨境法律合规支持。</p>\n<p>面向法律服务人员，“法问”可用作智能办案助手，为律师、公证员、司法鉴定人、仲裁员等法律服务专业人员提供类案检索、文书起草、证据审查、程序时间轴梳理等AI辅助能力，提升办案效率与质量。</p>\n<p>政府部门则可把它作为智能法律顾问，用来开展行政复议案辅助、政策法规检索问答、业务运行监测和风险预警等工作。</p>\n<p>据悉，“法问”将采取三步走发展路径：从“够用”到“好用”再到“智用”。聚焦日常刚需，立足够用实效，到12月底前，企业端、法律服务人员端、政府部门端将陆续上线运行。立足“好用”，将持续训练AI模型、扩展AI技能，到2027年推动“法问”具备法律服务行业中等专业水平的分析研判和处理建议能力。到2028年达到“智用”阶段，推动“法问”具备资深法律人的综合研判水平，成为法律服务行业里顶尖水平的AI高手。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/3d2d01286ba7.webp\" loading=\"lazy\" alt=\"\"></figure>",
+  "slug": "wx/6ee3918ce7",
+  "n_img": 3,
+  "n_block": 14,
+  "canonical_hint": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486309&idx=1",
+  "source_note": "2026-12-05 轮新文。内置 WebSearch「千问办公 法问 智能体 浙江省司法厅」命中官方 chksm 经典链接（§43.2）→ 本机 curl 桌面 Chrome UA + Referer 抓回 3,838,205B，biz 命中目标号。自带完整 #js_content（3 张 mmbiz）。"
+ },
+ {
   "title": "又攒了一堆NEW事！每周新本事Vol.02",
   "desc": "来看看严苛的训练给我带来了什么新东西",
   "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/RTs2B6JK9wwXELDvoJ4Gxic12wGgssJUOc7CtsiaPs51Bw6PRthY8555NHImzrdkh4zicHyFAnLQtesWlRRPK60HqBTMNGGZiaiaVbzRULm3XVEk/0?wx_fmt=jpeg",
@@ -14,6 +30,22 @@
   "n_block": 41,
   "canonical_hint": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486270&idx=1",
   "source_note": "2026-12-04 轮：内置 WebSearch 精确栏目词（千问办公 每周新本事 Vol.02）第 1 条直接返回官方 chksm 经典分享链接（§43.2）→ 本机 curl 桌面 Chrome UA + Referer 抓回 3,878,310B，biz 命中目标号（本页 biz 为对象字面量 `biz: \"\" || \"MzcwMzM3NjM1NQ==\"` 形态）。appmsg_type=9、自带完整 #js_content，未走贴图合成页。"
+ },
+ {
+  "title": "千问办公，能“拍”大片了",
+  "desc": "办公创作一站完成，打开「创意」就能使用 TapNow！",
+  "cover": "https://mmbiz.qpic.cn/mmbiz_jpg/RTs2B6JK9wymI3wFSrlTZHmv0jhiaQOqBu3bUWofmMd9I77xZGl5pxcibclBmjia4llibE4uoj0bbwCLZaVNeysEtMrppoibdndWKnZygy9WFnBA/0?wx_fmt=jpeg",
+  "author": "有创意的",
+  "published": "2026-12-02",
+  "published_ts": 1796179026,
+  "url": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486229&idx=1",
+  "cover_local": "wx_assets/3064a9531749.webp",
+  "content": "<p class=\"wx-eyebrow\">QwenWork Product</p>\n<p>问个扎心的问题： 你电脑桌面上，现在是不是也躺着 成片_终版_真的不改了_v8.mp4 ？</p>\n<p>以前做套营销素材，脚本、生图、转视频、剪辑散在不同软件里，一半时间都花在来回导出和搬运上。</p>\n<p>今天，这些事能一站搞定—— 千问办公 正式上线「创意」功能，独家嵌入AI影像创作系统 TapNow 的 CreativeOS 2.0国内版完整创作能力 。</p>\n<p>说人话就是： 以后在 千问办公 里，动动嘴，一句话就能出图、出片，甚至现造一个三维世界。</p>\n<p>有何特色？</p>\n<p>全语音交互创作： 想到什么直接开口说。 随时提需求、改内容，不打断创作思路，也可以上传参考素材或文档，帮 Agent 更快理解你想要的感觉。</p>\n<p>多 Agent 协作： 从一个 AI 助手，到一支 AI 创作团队。 你说个想法，Super Agent 听懂需求，把活分给多个专业 Agent 同时干。不用自己一条条拆任务、来回切工具，几件事可以一起推进。</p>\n<p>AI 创意画布 Canvas： 在无限画布里，脚本、分镜、图像、视频、音频都以节点形式连成可视化工作流， 一张画布跑完从创意、分镜到成片的全流程 。画布内置 39 个创作模型 （涵盖图片、视频、音频音乐和文本），可以按需调用，也能直接和 Agent 对话，让它帮忙规划创意、拆解分镜并生成素材。</p>\n<p>三维世界引擎 Cinemap： 先搭一个会运转的三维世界，再生成影像。 语音或文字描述加上参考图，就能搭出可漫游、可修改的三维场景，也可以直接从 上百个模板世界 起步。先在里面安排走位、机位和运镜完成排戏，再把预演镜头发到创意画布里出成片。</p>\n<p>为何在这用？</p>\n<p>为什么直接在千问办公里用 TapNow？其实就图省这三件事：创作不用切平台： 在千问办公里干活，需要配图或视频，打开「创意」就是 TapNow，不用来回切软件、倒文件，创作可以一站搞定。</p>\n<p>积分不用分开买： 千问办公的账号和积分直接用来创作，不用去 TapNow 单独注册账号、买积分。</p>\n<p>素材不用从头做： 项目中的视觉素材可以完整保留在资产库，下次接着用、接着改，让品牌资产可沉淀。</p>\n<p>具体怎么用？</p>\n<p>直接看电商、广告与品牌营销、影视制作三大高频场景的演示👇01电商场景： 一张商品图，出齐整套卖货物料</p>\n<p>以前上新品，找棚、拍图、剪片走下来费时又费钱。现在电商运营上传一张商品图， 白底图、场景图、细节图和短视频 一套都能直接生成。</p>\n<p>服饰品牌 歌瑞尔 就是共创客户之一： 过去他们做一条品牌视频，要经过模特拍摄、场景拍摄和后期剪辑，纯人工制作周期 约一个月 ，改用其他 AI 工具又因为生成不稳定反复返工。现在在一条 三人芭蕾主题 的品牌视频里，团队 只拍了一组商品图和模特图 ，其余画面全部在「创意」画布上生成，制作周期压缩到了 约一天 。</p>\n<h4 class=\"wx-sub\">02</h4>\n<h4 class=\"wx-sub\">广告与品牌营销： 想法落地，不用干等排期</h4>\n<p>市场部平时最头疼的，就是脑子里创意方向定了，落成具体物料却要跨团队来回沟通、反复返工。</p>\n<p>在「创意」功能里，市场部可以直接把创意方向转化为图片和视频素材，过程中边聊边改，从策划到成片一套顺下来，团队协作也都在同一张画布里同步推进。</p>\n<h4 class=\"wx-sub\">03</h4>\n<p>影视制作：开机前先“排一遍戏”拍片最怕正式开机了才发现调度别扭、镜头不顺。</p>\n<p>影视团队现在可以在拍摄前先完成虚拟预演——在三维场景里提前试好走位、机位和运镜，连“ 一镜到底” 这种复杂调度，也能以更低成本提前验证效果，心里有底再开拍。</p>\n<p>如何启用？</p>\n<p>千问办公 企业版和个人付费版 用户，打开 千问办公客户端或网页端 ，点击左侧栏的 「创意」 就能直接进入。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/7e5c55b9ad39.webp\" loading=\"lazy\" alt=\"\"></figure>\n<p>不用懂复杂的建模，也不用多个平台来回切换。 一个画布让你的想法秒变画面~ 记得点开左侧栏「创意」上手试试哦。</p>\n<figure class=\"gb-fig\"><img class=\"wx-img\" src=\"wx_assets/889621ec3ae0.webp\" loading=\"lazy\" alt=\"\"></figure>",
+  "slug": "wx/834a4d7fa9",
+  "n_img": 2,
+  "n_block": 31,
+  "canonical_hint": "https://mp.weixin.qq.com/s?__biz=MzcwMzM3NjM1NQ==&mid=2247486229&idx=1",
+  "source_note": "2026-12-05 轮：长期缺口 A 补齐。内置 WebSearch 用**精确标题**「千问办公 能\"拍\"大片了」→ 第 1 条直接返回官方 chksm 经典分享链接（§43.2）→ 本机 curl 桌面 Chrome UA + Referer 抓回 3,924,681B，biz 命中目标号。自带完整 #js_content（7 处 body data-src / 3 张 mmbiz）。"
  },
  {
   "title": "“数字重庆×千问办公”联合试点启动，AI同事上岗渝快政",
