@@ -541,7 +541,16 @@ def main():
     for i, url in enumerate(urls, start=1):
         print("[%d/%d] %s" % (i, len(urls), url))
         try:
-            have[url] = process(url, i, cache)
+            meta = process(url, i, cache)
+            old = have.get(url)
+            # §5b 防御：占位页/过期签名会产出「无标题 + 0 图 + 极少块」的空壳；
+            # 同一 URL 既有记录非空时，宁可保留旧记录也不要用空壳原地覆盖。
+            if (old and old.get("title") not in ("", "（无标题）")
+                    and meta.get("title") in ("", "（无标题）")
+                    and meta.get("n_img", 0) == 0 and meta.get("n_block", 0) < 3):
+                print("  丢弃空壳（保留既有记录）：%s" % old.get("title"))
+                continue
+            have[url] = meta
         except Exception as e:
             print("  FAIL:", e)
 
