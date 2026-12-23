@@ -4951,3 +4951,39 @@ https://mp.weixin.qq.com/s/Eg-2TmVjAvRacWM5KRSJZQ
 #   ★ 下轮：① 有链接先 WX_MAX_KB=80；② 起手仍用 WebSearch article 账号定向核对存在性；
 #     ③ 向用户一次性索取 12-01 起链接清单（缺口 23 篇，含 Vol.04、Vol.07 与 12-18 古茗联名文）。
 # ============================================================================
+# ============================================================================
+# 2026-12-23（第 99 轮巡检）零入库 —— 库保持 98 篇 / 成书未变
+#   结论：官方号 12-04「法问」之后仍无可抓的新推文（自动链路连续第 14 轮 0 入库）。
+#   成书仍 146 章 / 13 大部分 / 957 图 / 25,813,915 B（24.62MiB），
+#   三副本 MD5 9a9d8b8c4d317879c0f961cf8f350d21（连续第 16 轮逐字节相同）⇒ 未重建。
+#
+#   ★ 通道矩阵（第 99 轮，2026-12-23 09:08 起手）
+#     本机 weixin?type=2 urllib：200 + text/plain + LEN=0（连续第 12 轮）；
+#     本机 weixin /link urllib：200 + text/plain + LEN=0；
+#     本机 www.sogou.com/web：200 / 4,875B antispider+captcha（anticaptcha 页）；
+#     DDG html：202 / 15,261B mp=0；
+#     dingtalk-asia.com/zh/news：本机 HTTP 302 重定向死循环；
+#     open.qwenwork.cn：200 / 779B SPA 壳（WebFetch 读到开发文档/能力介绍，无资讯栏目）；
+#     WebFetch weixin.sogou.com（type=2 账号词「千问办公QwenWork」/「千问办公 上新」）：200 empty body；
+#     WebFetch www.sogou.com/web（site:mp.weixin.qq.com + 千问办公 上新 + _ast 破缓存）→ SourceVerifyCode 3b1966dee30d；
+#     WebFetch 360 so.com（site:mp.weixin.qq.com 千问办公）→ 「未找到相关搜索结果」；
+#     WebSearch article（账号定向）可读整篇正文，URL 仍隐藏（link hidden），不能入库。
+#     离线内链挖掘（§5c）：24 条带 chksm 的官方链接，按 mid 对账 0 条不在库。
+#     ⇒ 正文通道 24/27 成功（3 FAIL 为占位页，均已在库），缺的仍只是 mp 链接。
+#
+#   ★ 栏目探针（WebSearch article）
+#     - 「千问办公产品新鲜事 Vol.08」→ 0 条；
+#     - 「千问办公 每周新本事」→ 返回 Vol.04 正文（V2.7.0 等，已在第 97 轮登记为缺口第 22 篇）；
+#     - 「千问办公 上新」→ 返回生态开放平台（12-14，QwenWorkNews，缺口）、
+#       12-01 数字重庆、敏捷版、MaaS 等（均在库或已登记缺口）；
+#     - 「千问办公 年终 盘点 活动」→ 复旦新闻学院合作（QwenWorknews）、案例征集（QwenWorkcase）、
+#       「这杯古茗，千仔先“柑”为敬！」（12-18 联名，已登记缺口）等，无 12-19 之后新条目可确认。
+#
+#   ★ crawl：27 源 24 成功 + 3 FAIL（占位页需 JS，均已在库）；去重 122→98，JSON 深度全等；
+#     170 项 webp 回涨 + 3 个未跟踪 raw → git checkout / git clean 还原。
+#     五道自检全绿：98→98 / 丢 0 增 0 / 空壳 0 / 标题重复 2 组（预期）/ 字段变化 0 / deep_equal=True。
+#
+#   ★ 下轮：① 有链接先 WX_MAX_KB=80；② 起手仍用 WebSearch article 账号定向核对存在性；
+#     ③ 向用户一次性索取 12-01 起链接清单（缺口 23 篇，含 Vol.04、Vol.07、12-08 欢迎6位新朋友、
+#        12-18 古茗联名文等）。
+# ============================================================================
